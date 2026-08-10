@@ -1,9 +1,9 @@
 :root {
-  --primary: #4F46E5;
-  --primary-dark: #2D2A9E;
-  --primary-light: #6C63F2;
-  --green: #17B26A;
-  --green-dark: #12995A;
+  --primary: #1E5192;
+  --primary-dark: #2A449A;
+  --primary-light: #3276B6;
+  --green: #EF4D23;
+  --green-dark: #f37d1d;
   --navy: #0E1526;
   --text-dark: #101223;
   --text-gray: #6B7280;
@@ -181,7 +181,7 @@ a { text-decoration: none; }
   letter-spacing: .08em;
   text-transform: uppercase;
 }
-.dms-eyebrow-light { color: #6EE7B7; }
+.dms-eyebrow-light { color: var(--green-dark); }
 .dms-section-title { font-size: 2.1rem; margin-top: .6rem; font-weight: 800; }
 .dms-section-sub { color: var(--text-gray); margin-top: .8rem; font-size: 1.02rem; }
 .dms-section-sub-light { color: rgba(255,255,255,.7); }
@@ -229,7 +229,7 @@ a { text-decoration: none; }
 .dms-bar-labels { display: flex; gap: .8rem; margin-top: .4rem; }
 .dms-bar-labels span { flex: 1; text-align: center; font-size: .68rem; color: var(--text-gray); }
 .dms-mini-stat-card { background: #fff; border-radius: var(--radius-md); padding: 1rem 1.1rem; height: 100%; }
-.dms-mini-stat-num { font-size: 1.5rem; font-weight: 800; color: var(--primary); margin: .2rem 0 .5rem; }
+.dms-mini-stat-num { font-size: 1.5rem; font-weight: 800; color: var(--green) !important; margin: .2rem 0 .5rem; }
 .dms-progress { height: 6px; background: #E5E7EB; border-radius: 999px; overflow: hidden; }
 .dms-progress span { display: block; height: 100%; background: var(--primary); border-radius: 999px; }
 .dms-progress-green span { background: var(--green); }
